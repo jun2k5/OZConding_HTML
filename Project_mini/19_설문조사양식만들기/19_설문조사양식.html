@@ -1,0 +1,84 @@
+<!DOCTYPE hyml>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>문서의 제목</title>
+</head>
+<body>
+    <header>
+        <h1>설문조사 양식</h1>
+        <p>모든 항목에 빠짐없이 체크해주십시오.</p>
+    </header>
+    <hr>
+    <main>
+        <form>
+            <fieldset>
+                <legend>개인 정보</legend>
+                <label for="name">이름</label>
+                <input type="text" id="name" name="name" placeholder="본명을 입력하세요"><br>
+
+                <label for="email">이메일주소</label>
+                <input type="email" id="email" name="email" placeholder="메일 주소 쓰세요">
+            </fieldset>
+            <fieldset>
+                <legend>설문</legend>
+                <p>연령대가 어떻게 되십니까?</p>
+                <label>
+                    <input type="radio" id="teen" name="age">10대
+                </label>
+                <label>
+                    <input type="radio" id="twenty" name="age">20대
+                </label>
+                <label>
+                    <input type="radio" id="thirty" name="age">30대
+                </label>
+                <label>
+                    <input type="radio" id="fourty" name="age">40대
+                </label>
+                <label>
+                    <input type="radio" id="fifty" name="age">50대
+                </label>
+                <label>
+                    <input type="radio" id="other" name="age">그 외
+                </label>
+                <p>학원을 선택할 때 가장 주요하게 생각하는 것을 무엇입니까? 모두 고르시오.</p>
+                <label>
+                    <input type="checkbox" name="academy" id="location">위치
+                </label>
+                <label>
+                    <input type="checkbox" name="academy" id="price">학원비
+                </label>
+                <label>
+                    <input type="checkbox" name="academy" id="teacher">강사
+                </label>
+                <label>
+                    <input type="checkbox" name="academy" id="infra">시설
+                </label>
+                <p>학원의 적정 학원비는 어느정도라고 생각하십니까?</p>
+                <label for="10won">
+                <input type="radio" name="fee" id="10won">10만원대
+                </label>
+                <label for="20won">
+                <input type="radio" name="fee" id="20won">20만원대
+                </label>
+                <label for="30won">
+                <input type="radio" name="fee" id="30won">30만원대
+                </label>
+                <label for="40won">
+                <input type="radio" name="fee" id="40won">40만원 이상
+                </label>                                                
+            </fieldset>
+            <fieldset>
+                <legend>기타 의견</legend>
+                <textarea cols="30" rows="3" name="comment" placeholder="기타 의견을 자유롭게 적어주세요"></textarea>
+            </fieldset>
+            <input type="submit">
+        </form>
+    </main>
+    <hr>
+    <footer>
+        <p>입력하느라 수고하셨습니다.</p>
+    </footer>
+</body>
+</html>
+
