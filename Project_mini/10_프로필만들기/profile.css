@@ -1,0 +1,42 @@
+* {
+    text-align: center;
+}
+
+html {
+    background-color: #e6dddd;
+}
+
+body {
+    width: 640px;
+    margin: auto;
+
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+    font-family: 'Single Day', cursive;
+    font-weight: 100;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    border-color: papayawhip;
+    border-width: 3px;
+    border-style: solid;
+}
+
+p {
+    font-size : 30px;
+}
+
+#introduce {
+    font-family: "Dongle", cursive;
+    line-height: 10px;
+}
+
